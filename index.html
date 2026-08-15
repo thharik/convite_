@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Um convite especial 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span>
+  </div>
+
+  <main class="card">
+    <!-- TELA 1 -->
+    <section id="telaConvite" class="screen active">
+      <div class="eyebrow">tenho uma perguntinha...</div>
+
+      <img
+        src="gatinho.gif"
+        alt="Gatinho fofo segurando um coração"
+        class="cat-gif"
+      />
+
+      <h1>você topa sair comigo?</h1>
+      <p class="subtitle">
+        Vai ser bom te conhecer melhor.
+      </p>
+
+      <div class="buttons-area" id="buttonsArea">
+        <button id="btnSim" class="btn btn-primary">Sim, eu topo! ✨</button>
+        <button id="btnNao" class="btn btn-secondary">Não 😅</button>
+      </div>
+
+      <p class="tiny">Escolha com sabedoria… o botão “não” é meio tímido 👀</p>
+    </section>
+
+    <!-- TELA 2 -->
+    <section id="telaData" class="screen">
+      <div class="success-icon">💞</div>
+      <div class="eyebrow">aeee, você disse sim!</div>
+      <h2>Agora escolhe um dia para o nosso encontro</h2>
+      <p class="subtitle">
+        Pode escolher com calma. Eu já estou sorrindo daqui.
+      </p>
+
+      <div class="date-box">
+        <label for="dataEncontro">Qual dia fica melhor para você?</label>
+        <input type="date" id="dataEncontro" />
+        <button id="btnConfirmar" class="btn btn-primary full">
+          Fechar esse encontro 💕
+        </button>
+      </div>
+
+      <button id="btnVoltar" class="link-button">← voltar</button>
+    </section>
+
+    <!-- TELA 3 -->
+    <section id="telaFinal" class="screen">
+      <div class="success-icon pulse">💗</div>
+      <div class="eyebrow">então está combinado</div>
+      <h2 id="mensagemFinal">Nos vemos em breve!</h2>
+      <p class="subtitle">
+        Agora só falta decidir o lugar… e eu já estou animado.
+      </p>
+
+      <div style="display:flex; flex-direction:column; gap:12px; width:min(100%, 340px); margin:24px auto 0;">
+        <button id="btnCompartilhar" class="btn btn-primary">
+          Enviar minha resposta 💌
+        </button>
+        <button id="btnRecomecar" class="btn btn-secondary">
+          Ver o convite de novo
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
